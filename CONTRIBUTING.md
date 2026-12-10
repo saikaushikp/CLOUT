@@ -31,7 +31,7 @@ For anything larger than a small fix, **open an issue first** to agree on the ap
 **Linux and macOS (Terminal):**
 
 ```bash
-git clone https://github.com/saikaushhikp/CLOUT.git
+git clone https://github.com/saikaushikp/CLOUT.git
 cd CLOUT
 
 conda env create -f environment.yml      # the "mas" environment: Python, Node.js, PyTorch, FastAPI, pytest
@@ -43,7 +43,7 @@ cd web && npm ci && cd ..                 # web game dependencies
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/saikaushhikp/CLOUT.git
+git clone https://github.com/saikaushikp/CLOUT.git
 Set-Location CLOUT
 conda env create -f environment.yml
 conda activate mas
@@ -218,7 +218,7 @@ Pull requests are reviewed by the maintainers. Small, focused pull requests get 
 
 ## Reporting bugs and suggesting features
 
-Open an issue on [GitHub](https://github.com/saikaushhikp/CLOUT/issues).
+Open an issue on [GitHub](https://github.com/saikaushikp/CLOUT/issues).
 
 **For a bug, include:**
 - what you did, what you expected and what happened;
