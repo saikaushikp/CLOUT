@@ -58,7 +58,7 @@ Built by **Team Dumbocracy** as a Multi-Agent Systems course project at IIT Hyde
 **Linux and macOS (Terminal):**
 
 ```bash
-git clone https://github.com/saikaushhikp/CLOUT.git
+git clone https://github.com/saikaushikp/CLOUT.git
 cd CLOUT
 
 conda env create -f environment.yml        # the "mas" environment: Python, Node.js, PyTorch, FastAPI and Clout itself
@@ -70,7 +70,7 @@ cd web && npm ci && cd ..                   # the web game's dependencies
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/saikaushhikp/CLOUT.git
+git clone https://github.com/saikaushikp/CLOUT.git
 Set-Location CLOUT
 
 conda env create -f environment.yml
